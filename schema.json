@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "shotium 渲染插件配置",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "mode": {
+      "type": "string",
+      "enum": ["inprocess", "daemon"],
+      "default": "inprocess",
+      "description": "引擎跑在哪里。inprocess 单张开销最小，内存算在 bot 头上；daemon 放进独立进程，bot 重启不用重新付冷启动的钱"
+    },
+    "viewport": {
+      "type": "object",
+      "additionalProperties": false,
+      "default": { "width": 800, "height": 600 },
+      "description": "默认视窗（CSS 像素）。宽度同时是 html 片段的排版宽度",
+      "properties": {
+        "width": { "type": "number", "minimum": 1, "maximum": 30000, "default": 800 },
+        "height": { "type": "number", "minimum": 1, "maximum": 30000, "default": 600 }
+      }
+    },
+    "scale": {
+      "type": "number",
+      "minimum": 0.01,
+      "maximum": 8,
+      "default": 1,
+      "description": "设备像素比"
+    },
+    "type": {
+      "type": "string",
+      "enum": ["png", "jpeg", "webp"],
+      "default": "png",
+      "description": "截图命令的默认输出格式。出站 html 段固定 png，不受这里影响"
+    },
+    "quality": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 90,
+      "description": "压缩质量，只对 jpeg/webp 生效"
+    },
+    "timeout": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 600000,
+      "default": 30000,
+      "description": "导航超时(ms)"
+    },
+    "waitUntil": {
+      "type": "string",
+      "enum": ["load", "networkidle"],
+      "default": "load",
+      "description": "load 等解析完成、load 事件触发、请求全部结束；networkidle 再多等一个 500ms 的静默窗口，适合 load 之后还在继续取资源的页面"
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": "#ffffff",
+      "description": "html 片段的底色，整页文档不受影响"
+    },
+    "fontFamily": {
+      "type": "string",
+      "default": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans SC\", sans-serif",
+      "description": "html 片段的默认字体栈。用的是宿主机装的字体"
+    },
+    "maxImageHeight": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100000,
+      "default": 0,
+      "description": "单张图片的最大高度(设备像素)，超过就无损切成多张。0 表示不切，只对 png 生效"
+    },
+    "sliceCompression": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 9,
+      "default": 3,
+      "description": "切片重新编码的 deflate 级别。级别 9 比级别 3 慢好几倍，体积只差个位数百分比"
+    },
+    "allowFileAccess": {
+      "type": "boolean",
+      "default": true,
+      "description": "允许文档读取 file: 子资源。本地模板里的图片和注册进来的字体要靠它"
+    },
+    "takeOverHtmlSegments": {
+      "type": "boolean",
+      "default": true,
+      "description": "接管 @zhin.js/core 富文本段通道里的 html/markdown 转图"
+    },
+    "cacheDir": {
+      "type": "string",
+      "default": "",
+      "description": "HTTP 磁盘缓存目录。留空用引擎默认目录，填 off 关掉缓存"
+    },
+    "cacheMaxBytes": {
+      "type": "number",
+      "minimum": 0,
+      "default": 268435456,
+      "description": "HTTP 磁盘缓存上限(字节)"
+    },
+    "userAgent": {
+      "type": "string",
+      "default": "",
+      "description": "自定义 UA，留空用引擎内置的"
+    },
+    "idleTimeoutMs": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 86400000,
+      "default": 300000,
+      "description": "daemon 模式下的空闲退出时间(ms)，0 表示不退出"
+    },
+    "logStats": {
+      "type": "boolean",
+      "default": false,
+      "description": "每次渲染打一行耗时统计"
+    }
+  }
+}

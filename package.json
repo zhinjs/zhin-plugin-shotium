@@ -1,0 +1,98 @@
+{
+  "name": "@zhin.js/plugin-shotium",
+  "version": "0.1.0",
+  "description": "zhin.js 的 shotium 渲染插件：用裁剪过的 chromium 把 HTML 渲染成图片",
+  "type": "module",
+  "main": "./lib/index.js",
+  "types": "./lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "development": "./src/index.ts",
+      "import": "./lib/index.js",
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "src",
+    "plugin.js",
+    "commands",
+    "schema.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "clean": "node -e \"fs.rmSync('lib',{recursive:true,force:true})\"",
+    "lint": "tsc --noEmit -p tsconfig.entries.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepack": "npm run build && node scripts/build-plugin-entries.mjs",
+    "postpack": "node scripts/build-plugin-entries.mjs --clean"
+  },
+  "keywords": [
+    "zhin",
+    "zhin.js",
+    "bot",
+    "plugin",
+    "shotium",
+    "chromium",
+    "html-to-image",
+    "screenshot",
+    "render"
+  ],
+  "author": "sj817",
+  "license": "MIT",
+  "homepage": "https://github.com/sj817/zhin-plugin-shotium#readme",
+  "bugs": "https://github.com/sj817/zhin-plugin-shotium/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sj817/zhin-plugin-shotium.git"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "dependencies": {
+    "@shotkit/shotium": "^0.3.3"
+  },
+  "peerDependencies": {
+    "@zhin.js/command": "^1.0.0",
+    "@zhin.js/core": "^1.5.0",
+    "@zhin.js/logger": "^1.0.0",
+    "zhin.js": "^6.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@zhin.js/command": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.15",
+    "@zhin.js/command": "^1.0.16",
+    "@zhin.js/core": "^1.5.15",
+    "@zhin.js/logger": "^1.0.77",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.10",
+    "zhin.js": "^6.0.15"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  },
+  "zhin": {
+    "protocol": 1,
+    "type": "plugin",
+    "entry": "./plugin.js",
+    "engine": "^1.0.0",
+    "runtime": "trusted",
+    "features": [
+      {
+        "package": "@zhin.js/command",
+        "api": "^1.0.0",
+        "optional": true
+      }
+    ],
+    "plugins": []
+  }
+}
