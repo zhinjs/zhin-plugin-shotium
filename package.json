@@ -54,7 +54,7 @@
     "node": "^20.19.0 || >=22.12.0"
   },
   "dependencies": {
-    "@shotkit/shotium": "^0.3.3"
+    "@shotkit/shotium": "0.14.0-rc.2"
   },
   "peerDependencies": {
     "@zhin.js/command": "^1.0.0",

@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@shotkit/shotium':
-        specifier: ^0.3.3
-        version: 0.3.3
+        specifier: 0.14.0-rc.2
+        version: 0.14.0-rc.2
     devDependencies:
       '@types/node':
         specifier: ^22.19.15
@@ -41,6 +41,59 @@ packages:
 
   '@oxc-project/types@0.147.0':
     resolution: {integrity: sha512-IJ3s6ltHLp45S0bh7phkX+gJO7A1Wuz2EaqpAhb8WjqDwbzMiWKHhyyT42tskaWjEYXtHtVCPpnBJVT9+dcRLg==}
+
+  '@pixel.js/shotium-darwin-arm64@0.14.0-rc.2':
+    resolution: {integrity: sha512-w8T6OMsFdWOvWOaZVeMxro7CTA/Cx0CfX/Oc187vd72SiE/OOChQAI1F1bR66ajz16r8PIlH15Cc/+1nld/7cQ==}
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@pixel.js/shotium-darwin-x64@0.14.0-rc.2':
+    resolution: {integrity: sha512-dPgG5vEtHotE3zoourEdpB7xKe6oe2Zlc7j+rrTpw7tjjP53OvLfYwFM78TxWx/8JUOkFm0y/rihgPRAppq48Q==}
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [darwin]
+
+  '@pixel.js/shotium-linux-arm64-musl@0.14.0-rc.2':
+    resolution: {integrity: sha512-IaeOh07+LD+YmBsdNbKdh0lsFqfGT5nIJG4vOiy7iDjs7HYlZzXEwYf+/yArUs/Fy9GpVMQkEEzw0d7uE9o1TQ==}
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [linux]
+
+  '@pixel.js/shotium-linux-arm64@0.14.0-rc.2':
+    resolution: {integrity: sha512-Yzeuz2JG3VCMW2u3Wo6irejorJnPvylVZWkDlOZWPeK2GOXlB1rZrIKCdS/cvkRr/ifbYisEVWivo+eYHuBCQg==}
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [linux]
+
+  '@pixel.js/shotium-linux-x64-musl@0.14.0-rc.2':
+    resolution: {integrity: sha512-gngTDuxC/sAXy7LQ6N0o8dD+bjam4pztIyEZ31Z25UvSKeBcAsz1mm4+/iaNLd9fldHXipyr1MTV4e9y8AngTg==}
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [linux]
+
+  '@pixel.js/shotium-linux-x64@0.14.0-rc.2':
+    resolution: {integrity: sha512-GMm9iLwkbQnKK1zhjkQDdR8vXQeMbzUHCYvaIhz98N24ioLROVAwGNTquO4aJ18troZN/WpGLo5QnTRm+KP+EQ==}
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [linux]
+
+  '@pixel.js/shotium-win32-arm64@0.14.0-rc.2':
+    resolution: {integrity: sha512-ABF62kGKT+8dqTShb8gP6pjGBJd7qNeIiluINjDWxbS5o5kNtdag4Wikda9q6Wzo6yo8TRmymPCuOXerNYEGzQ==}
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [win32]
+
+  '@pixel.js/shotium-win32-x64@0.14.0-rc.2':
+    resolution: {integrity: sha512-iKaITQFSRa00uN42NA4jmWnE9LooKEq4rqzLurfu/iDj7Iz8v2faMnekYJonGu6JV0KZPHicsXCtA7JKbDPcCQ==}
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [win32]
+
+  '@pixel.js/shotium@0.14.0-rc.2':
+    resolution: {integrity: sha512-COOxJNONWhoDnbd36MsDyPf3QGO22wRtgyKkNS6W9cIH1jlSCVtk73D4mM6IKlkZsQdOyfbDB54dxEWTDgE9ZA==}
+    engines: {node: '>=18'}
+    hasBin: true
 
   '@rolldown/binding-android-arm-eabi@1.2.6':
     resolution: {integrity: sha512-b+jTcARdTiFLI6jB4a5XjTm0RWd6KcRfQj/I2356fxUZemiho9zQLxo0RtCuMDAyKcLo6cEltkgbQp6d1+sjjQ==}
@@ -135,44 +188,8 @@ packages:
   '@rolldown/pluginutils@1.0.1':
     resolution: {integrity: sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==}
 
-  '@shotkit/shotium-darwin-arm64@0.3.3':
-    resolution: {integrity: sha512-ptirkVh0oJfvPo+OYq7MdTNvNc4/a+x3PpsGsHR4Tr1ADWJ2SoqprvdIJSnIb6Po0QZcuSbxse4KWkLYXiy2DA==}
-    engines: {node: '>=18'}
-    cpu: [arm64]
-    os: [darwin]
-
-  '@shotkit/shotium-darwin-x64@0.3.3':
-    resolution: {integrity: sha512-YiLBSJ2qVdVODIDvlQIwsWr063V6mo1bH2vFWMdfrqVFW0PmqrmyuSSZaoHzB8YgwCxsvjLbVVhhKhb9q16phg==}
-    engines: {node: '>=18'}
-    cpu: [x64]
-    os: [darwin]
-
-  '@shotkit/shotium-linux-arm64@0.3.3':
-    resolution: {integrity: sha512-G3UcvTgd6Mbh1haoFA+co2JgYTOp7JNhCIkB6XdhMVDvYYSRxBv56r3ek+MlQYYTcYzvLBneteetxRP2koTEkA==}
-    engines: {node: '>=18'}
-    cpu: [arm64]
-    os: [linux]
-
-  '@shotkit/shotium-linux-x64@0.3.3':
-    resolution: {integrity: sha512-KlnD9zR0oLwzYgyYb4CCCqpD41g/UDaDOczyxZ5fUFKJNRfwRPfTcNTOFZr9vV862I2NPfTyEBiaaRSDmvIReQ==}
-    engines: {node: '>=18'}
-    cpu: [x64]
-    os: [linux]
-
-  '@shotkit/shotium-win32-arm64@0.3.3':
-    resolution: {integrity: sha512-fUVIi/12k34wMPTHzdN9bMYt2PIqek4XFs+IWF5g5i1WaKnuOUsYZ1DbJO5Tas7Mz8sjmNzPopBbUmXtHF9ISg==}
-    engines: {node: '>=18'}
-    cpu: [arm64]
-    os: [win32]
-
-  '@shotkit/shotium-win32-x64@0.3.3':
-    resolution: {integrity: sha512-U+AE1JBHtxBbxRQg3r/PMIZPCZknjeTg0o6/uZC6aAoPyl5aszClGMLYZ4JFll6ffGYfNOdP6vP+moBrL04zeA==}
-    engines: {node: '>=18'}
-    cpu: [x64]
-    os: [win32]
-
-  '@shotkit/shotium@0.3.3':
-    resolution: {integrity: sha512-bXaSs7zXV2oAkFloOsgZhjCLrKHO26ycMNnw22soy+w0D4fL2wfm8mwpSOUTBaaZ7xmyoXMUwCg2NmX9dc6MQQ==}
+  '@shotkit/shotium@0.14.0-rc.2':
+    resolution: {integrity: sha512-OuV/VF5TNj+rxayQODSiPT39A/1+kYLJjxoztlCEu75HUz4gRSFS+KofDTZNQrn181TZKBfbR8zhkQGvjbEg7Q==}
     engines: {node: '>=18'}
 
   '@standard-schema/spec@1.1.0':
@@ -733,6 +750,41 @@ snapshots:
 
   '@oxc-project/types@0.147.0': {}
 
+  '@pixel.js/shotium-darwin-arm64@0.14.0-rc.2':
+    optional: true
+
+  '@pixel.js/shotium-darwin-x64@0.14.0-rc.2':
+    optional: true
+
+  '@pixel.js/shotium-linux-arm64-musl@0.14.0-rc.2':
+    optional: true
+
+  '@pixel.js/shotium-linux-arm64@0.14.0-rc.2':
+    optional: true
+
+  '@pixel.js/shotium-linux-x64-musl@0.14.0-rc.2':
+    optional: true
+
+  '@pixel.js/shotium-linux-x64@0.14.0-rc.2':
+    optional: true
+
+  '@pixel.js/shotium-win32-arm64@0.14.0-rc.2':
+    optional: true
+
+  '@pixel.js/shotium-win32-x64@0.14.0-rc.2':
+    optional: true
+
+  '@pixel.js/shotium@0.14.0-rc.2':
+    optionalDependencies:
+      '@pixel.js/shotium-darwin-arm64': 0.14.0-rc.2
+      '@pixel.js/shotium-darwin-x64': 0.14.0-rc.2
+      '@pixel.js/shotium-linux-arm64': 0.14.0-rc.2
+      '@pixel.js/shotium-linux-arm64-musl': 0.14.0-rc.2
+      '@pixel.js/shotium-linux-x64': 0.14.0-rc.2
+      '@pixel.js/shotium-linux-x64-musl': 0.14.0-rc.2
+      '@pixel.js/shotium-win32-arm64': 0.14.0-rc.2
+      '@pixel.js/shotium-win32-x64': 0.14.0-rc.2
+
   '@rolldown/binding-android-arm-eabi@1.2.6':
     optional: true
 
@@ -780,32 +832,9 @@ snapshots:
 
   '@rolldown/pluginutils@1.0.1': {}
 
-  '@shotkit/shotium-darwin-arm64@0.3.3':
-    optional: true
-
-  '@shotkit/shotium-darwin-x64@0.3.3':
-    optional: true
-
-  '@shotkit/shotium-linux-arm64@0.3.3':
-    optional: true
-
-  '@shotkit/shotium-linux-x64@0.3.3':
-    optional: true
-
-  '@shotkit/shotium-win32-arm64@0.3.3':
-    optional: true
-
-  '@shotkit/shotium-win32-x64@0.3.3':
-    optional: true
-
-  '@shotkit/shotium@0.3.3':
-    optionalDependencies:
-      '@shotkit/shotium-darwin-arm64': 0.3.3
-      '@shotkit/shotium-darwin-x64': 0.3.3
-      '@shotkit/shotium-linux-arm64': 0.3.3
-      '@shotkit/shotium-linux-x64': 0.3.3
-      '@shotkit/shotium-win32-arm64': 0.3.3
-      '@shotkit/shotium-win32-x64': 0.3.3
+  '@shotkit/shotium@0.14.0-rc.2':
+    dependencies:
+      '@pixel.js/shotium': 0.14.0-rc.2
 
   '@standard-schema/spec@1.1.0': {}
 
